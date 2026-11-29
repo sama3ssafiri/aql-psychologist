@@ -2,29 +2,31 @@
 {% assign ocd_chapter = 'https://psychiatryonline.org/doi/10.1176/appi.books.9780890425787.x06_Obsessive_Compulsive_and_Related_Disorders' %}
 <section class="dsm" aria-labelledby="dsm-title">
   <h2 id="dsm-title">DSM‑5‑TR Explorer</h2>
-  <p>Choose a cluster, then a chapter and diagnosis. You can also search by name.</p>
-  <div class="dsm-radial" hidden>
-    <div class="dsm-orbit" aria-label="DSM chapter map"></div>
-    <p class="dsm-radial-note">Clusters group chapters for browsing. The chapter names follow the DSM‑5‑TR.</p>
-  </div>
-  <div class="dsm-tools" hidden>
-    <h3 class="dsm-scope" tabindex="-1">Browse all diagnoses</h3>
-    <button type="button" class="dsm-clear-scope" hidden>Browse all chapters</button>
-    <label for="dsm-search">Search diagnoses or chapters</label>
-    <input id="dsm-search" type="search" placeholder="Try OCD or anxiety" autocomplete="off">
-    <p class="dsm-count" role="status"></p>
-    <div class="dsm-wheel" role="region" aria-label="Diagnosis wheel" tabindex="0"></div>
-    <div class="dsm-wheel-controls">
-      <button type="button" class="dsm-prev" aria-label="Previous diagnosis">↑</button>
-      <button type="button" class="dsm-open" aria-controls="dsm-entry-panel" aria-expanded="false">Open diagnosis</button>
-      <button type="button" class="dsm-next" aria-label="Next diagnosis">↓</button>
+  <p>Browse by chapter or search for a diagnosis.</p>
+  <div class="dsm-app" hidden>
+    <div class="dsm-toolbar">
+      <nav class="dsm-trail" aria-label="Explorer path"></nav>
+      <label class="dsm-search-label">Search
+        <input id="dsm-search" type="search" placeholder="Try OCD or anxiety" autocomplete="off">
+      </label>
     </div>
+    <div class="dsm-workspace">
+      <div class="dsm-dial-space">
+        <svg class="dsm-dial" viewBox="0 0 420 420" aria-label="DSM browsing wheel"></svg>
+        <div class="dsm-pager" hidden>
+          <button class="dsm-prev" type="button" aria-label="Previous wheel page">←</button>
+          <span class="dsm-page-count" aria-live="polite"></span>
+          <button class="dsm-next" type="button" aria-label="Next wheel page">→</button>
+        </div>
+      </div>
+      <section class="dsm-inspector" aria-labelledby="dsm-entry-title">
+        <p class="dsm-level"></p>
+        <h3 id="dsm-entry-title" tabindex="-1"></h3>
+        <div class="dsm-selection"></div>
+      </section>
+    </div>
+    <p class="dsm-group-note">The browsing groups organise the wheel. The chapters within them follow the DSM‑5‑TR.</p>
   </div>
-  <section id="dsm-entry-panel" class="dsm-reading" aria-labelledby="dsm-entry-title" hidden>
-    <h3 id="dsm-entry-title" tabindex="-1"></h3>
-    <div class="dsm-selection"></div>
-    <button type="button" class="dsm-close">Close diagnosis</button>
-  </section>
   <div class="dsm-tree">
     {% for chapter in site.data.aql_dsm %}
     <details class="dsm-branch">

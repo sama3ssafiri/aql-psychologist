@@ -46,7 +46,7 @@
       </div>
     </header>
 
-    <main id="main" class="{% if page.about_cv %}cv-page{% elsif page.url != '/' %}prose{% else %}homepage{% endif %}">
+    <main id="main" class="{% if page.about_cv %}cv-page{% elsif page.dsm_explorer %}prose dsm-page{% elsif page.url != '/' %}prose{% else %}homepage{% endif %}">
       {% if page.about_cv %}
       {% include aql-cv.html %}
       {% else %}
