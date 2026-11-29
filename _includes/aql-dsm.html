@@ -2,8 +2,14 @@
 {% assign ocd_chapter = 'https://psychiatryonline.org/doi/10.1176/appi.books.9780890425787.x06_Obsessive_Compulsive_and_Related_Disorders' %}
 <section class="dsm" aria-labelledby="dsm-title">
   <h2 id="dsm-title">DSM‑5‑TR Explorer</h2>
-  <p>Scroll to a diagnosis, then select it to open its outline.</p>
+  <p>Choose a cluster, then a chapter and diagnosis. You can also search by name.</p>
+  <div class="dsm-radial" hidden>
+    <div class="dsm-orbit" aria-label="DSM chapter map"></div>
+    <p class="dsm-radial-note">Clusters group chapters for browsing. The chapter names follow the DSM‑5‑TR.</p>
+  </div>
   <div class="dsm-tools" hidden>
+    <h3 class="dsm-scope" tabindex="-1">Browse all diagnoses</h3>
+    <button type="button" class="dsm-clear-scope" hidden>Browse all chapters</button>
     <label for="dsm-search">Search diagnoses or chapters</label>
     <input id="dsm-search" type="search" placeholder="Try OCD or anxiety" autocomplete="off">
     <p class="dsm-count" role="status"></p>
