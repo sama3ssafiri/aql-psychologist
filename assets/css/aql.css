@@ -346,3 +346,30 @@ body a:not(.cv-button-primary):is(:hover, :focus-visible),
 @media (max-width: 540px) {
   .home-explore-links { grid-template-columns: 1fr; }
 }
+
+.prose.visuals-page { max-width: none; }
+.visuals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1.25rem;
+}
+a.visual-card {
+  display: block;
+  padding: .85rem;
+  border: 1px solid var(--rule);
+  border-radius: .65rem;
+  background: color-mix(in srgb, var(--background) 97%, var(--text));
+  color: var(--text);
+  text-decoration: none;
+}
+.visual-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .35rem;
+  background: #13101d;
+}
+.visuals-grid .visual-card h2 { margin: .74rem 0 .2rem; font-size: 1.22rem; line-height: 1.25; }
+.visual-card p { color: var(--muted); font-size: .93rem; line-height: 1.5; text-shadow: none; }
+.visual-card:is(:hover, :focus-visible) { border-color: var(--accent); }
+.visual-article-link { margin-top: 1.5rem; }

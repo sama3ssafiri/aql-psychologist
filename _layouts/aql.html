@@ -16,10 +16,6 @@
     {% if page.about_cv %}<link rel="stylesheet" href="{{ '/assets/css/aql-cv.css' | relative_url }}"><script src="{{ '/assets/js/aql-cv.js' | relative_url }}" defer></script>{% endif %}
     {% if page.charge_game %}<link rel="stylesheet" href="{{ "/assets/css/aql-charge.css" | relative_url }}"><script src="{{ "/assets/js/aql-charge.js" | relative_url }}" defer></script>{% endif %}
     {% if page.puzzle_game %}<link rel="stylesheet" href="{{ "/assets/css/aql-puzzle.css" | relative_url }}"><script src="{{ "/assets/js/aql-puzzle.js" | relative_url }}" defer></script>{% endif %}
-    {% if page.dsm_explorer %}
-    <link rel="stylesheet" href="{{ '/assets/css/aql-dsm.css' | relative_url }}">
-    <script src="{{ '/assets/js/aql-dsm.js' | relative_url }}" defer></script>
-    {% endif %}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,7 +26,7 @@
       <div class="header-actions">
         <nav aria-label="Main navigation">
           <a href="{{ '/posts/' | relative_url }}"{% if page.url contains '/posts/' %} aria-current="{% if page.url == '/posts/' %}page{% else %}location{% endif %}"{% endif %}>Posts</a>
-          <a href="{{ '/visuals/' | relative_url }}"{% if page.url == '/visuals/' %} aria-current="page"{% endif %}>Visuals</a>
+          <a href="{{ '/visuals/' | relative_url }}"{% if page.url contains '/visuals/' %} aria-current="{% if page.url == '/visuals/' %}page{% else %}location{% endif %}"{% endif %}>Visuals</a>
           <a href="{{ '/resources/' | relative_url }}"{% if page.url contains '/resources/' %} aria-current="page"{% endif %}>Resources</a>
           <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         </nav>
@@ -46,12 +42,12 @@
       </div>
     </header>
 
-    <main id="main" class="{% if page.about_cv %}cv-page{% elsif page.dsm_explorer %}prose dsm-page{% elsif page.url != '/' %}prose{% else %}homepage{% endif %}">
+    <main id="main" class="{% if page.about_cv %}cv-page{% elsif page.visuals_index %}prose visuals-page{% elsif page.url != '/' %}prose{% else %}homepage{% endif %}">
       {% if page.about_cv %}
       {% include aql-cv.html %}
       {% else %}
       {% if page.url != '/' %}<h1>{{ page.title | escape }}</h1>{% endif %}
-      {% if page.url == '/posts/brain-in-relationships/' %}{% include aql-brain.html %}{% endif %}
+      {% if page.brain_explorer or page.url == '/posts/brain-in-relationships/' %}{% include aql-brain.html %}{% endif %}
       {{ content }}
       {% endif %}
     </main>
@@ -72,6 +68,7 @@
         <a href="{{ '/' | relative_url }}" data-description="Samuel Assafiri, attachment, trust and self-efficacy">Home</a>
         <a href="{{ '/posts/' | relative_url }}">Posts</a>
         <a href="{{ '/visuals/' | relative_url }}">Visuals</a>
+        <a href="{{ '/visuals/brain-in-relationships/' | relative_url }}" data-description="Interactive brain model about relationships, rejection and closeness">Brain in relationships</a>
         <a href="{{ '/resources/' | relative_url }}">Resources</a>
         <a href="{{ '/about/' | relative_url }}" data-description="Samuel Assafiri, provisional psychologist, skills and experience">About</a>
       </template>

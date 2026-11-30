@@ -26,10 +26,10 @@ permalink: /
 <section class="home-explore" aria-labelledby="explore-title">
   <h2 id="explore-title" class="section-heading">Explore</h2>
   <div class="home-explore-links">
-    <a href="{{ '/visuals/' | relative_url }}">
+    <a href="{{ '/visuals/brain-in-relationships/' | relative_url }}">
       <span class="home-explore-label">Visuals</span>
-      <strong>DSM‑5‑TR Explorer <span aria-hidden="true">→</span></strong>
-      <span>Explore diagnostic chapters and their key distinctions.</span>
+      <strong>Brain in relationships <span aria-hidden="true">→</span></strong>
+      <span>Explore rejection, closeness and other relationship experiences on an interactive brain model.</span>
     </a>
   </div>
 </section>
