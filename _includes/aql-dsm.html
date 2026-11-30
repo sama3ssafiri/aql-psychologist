@@ -1,29 +1,31 @@
 {% assign manual = 'https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890425787' %}
 <section class="dsm" aria-labelledby="dsm-title">
   <h2 id="dsm-title">DSM‑5‑TR Explorer</h2>
-  <p>Choose a chapter and follow a branch into its study notes.</p>
   <div class="dsm-network" hidden>
-    <label class="dsm-choose" for="dsm-chapter">Chapter
-      <select id="dsm-chapter">
-        {% for chapter in site.data.aql_dsm %}
-        <option value="{{ forloop.index0 }}">{{ chapter.title | escape }}</option>
-        {% endfor %}
-      </select>
-    </label>
-    <div class="dsm-graph">
-      <div class="dsm-hub">
-        <span>DSM‑5‑TR · Section II</span>
-        <h3 id="dsm-current"></h3>
-      </div>
-      <div class="dsm-branches" aria-label="Chapter branches">
-        <button type="button" data-branch="overview" aria-controls="dsm-reading">Overview</button>
-        <button type="button" data-branch="criteria" aria-controls="dsm-reading">Criteria</button>
-        <button type="button" data-branch="differentials" aria-controls="dsm-reading">Differentials</button>
-        <button type="button" data-branch="entries" aria-controls="dsm-reading">Entries</button>
-      </div>
+    <div class="dsm-toolbar">
+      <nav class="dsm-trail" aria-label="Explorer path"></nav>
+      <p class="dsm-hint" aria-live="polite"></p>
     </div>
-    <section class="dsm-reading" id="dsm-reading" aria-live="polite" aria-atomic="true"></section>
+    <div class="dsm-stage" aria-label="Interactive DSM chapter map">
+      <div class="dsm-scene">
+        <svg class="dsm-wires" aria-hidden="true"></svg>
+        <div class="dsm-nodes" role="group" aria-label="Map nodes"></div>
+      </div>
+      <section class="dsm-bubble" id="dsm-bubble" role="region" aria-labelledby="dsm-bubble-title" hidden>
+        <button class="dsm-close" type="button" aria-label="Close note">×</button>
+        <p class="dsm-bubble-context"></p>
+        <h3 id="dsm-bubble-title" tabindex="-1"></h3>
+        <div class="dsm-bubble-body"></div>
+        <a class="dsm-bubble-source" href="{{ manual }}">Open the DSM‑5‑TR ↗</a>
+      </section>
+    </div>
+    <nav class="dsm-pagination" aria-label="More entries in this chapter" hidden>
+      <button type="button" data-page="-1">← Previous</button>
+      <span></span>
+      <button type="button" data-page="1">Next →</button>
+    </nav>
   </div>
+  <script type="application/json" id="dsm-notes">{{ site.data.aql_dsm_notes | jsonify }}</script>
   <div class="dsm-fallback">
     {% for chapter in site.data.aql_dsm %}
     <details class="dsm-chapter">
@@ -43,5 +45,5 @@
     </details>
     {% endfor %}
   </div>
-  <p class="dsm-source">Chapter-level study summaries based on the <a href="{{ manual }}">DSM‑5‑TR (2022), Section II</a>. Consult the manual and <a href="https://www.psychiatry.org/psychiatrists/practice/dsm/updates-to-dsm/updates-to-dsm-5-tr-criteria-text/">APA updates</a> for complete criteria, exclusions and codes.</p>
+  <p class="dsm-source">Study summaries based on the <a href="{{ manual }}">DSM‑5‑TR (2022), Section II</a>. Consult the manual and <a href="https://www.psychiatry.org/psychiatrists/practice/dsm/updates-to-dsm/updates-to-dsm-5-tr-criteria-text/">APA updates</a> for complete criteria, exclusions and codes.</p>
 </section>

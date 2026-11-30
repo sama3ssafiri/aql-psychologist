@@ -1,0 +1,92 @@
+{
+  "Autism spectrum disorder": {
+    "page": 56,
+    "overview": "A developmental pattern that affects social communication and includes restricted or repetitive behaviours, interests or sensory experiences.",
+    "criteria": "There are persistent differences across social reciprocity, nonverbal communication and relationships, alongside multiple types of restricted or repetitive behaviour. Features start in development and have a meaningful impact on everyday functioning.",
+    "differentials": "Social pragmatic communication disorder involves communication differences without the restricted or repetitive patterns required for autism. Intellectual developmental disorder can co-occur. In that case, assess whether social communication is below what would be expected for the person’s developmental level."
+  },
+  "Attention-deficit/hyperactivity disorder (ADHD)": {
+    "page": 68,
+    "overview": "A developmental pattern of inattention, hyperactivity or impulsivity that interferes with everyday life.",
+    "criteria": "A persistent pattern in one or both symptom groups lasts at least six months. Several symptoms were present before age 12, show up in more than one setting and interfere with functioning. Symptom thresholds depend on age.",
+    "differentials": "Anxiety and mood disorders can affect concentration. Check when the problems started and whether they persist outside periods of worry or mood change. A learning disorder may make difficulties most noticeable during tasks involving a particular academic skill."
+  },
+  "Schizophrenia": {
+    "page": 113,
+    "overview": "A psychotic disorder that can affect perception, beliefs, communication, motivation and everyday functioning.",
+    "criteria": "At least two core symptoms are present during the active phase, with at least one of delusions, hallucinations or disorganised speech. The active phase usually lasts at least a month, the broader disturbance lasts at least six months, and functioning declines.",
+    "differentials": "Compare the duration with brief psychotic and schizophreniform disorders. Track the timing of mood episodes and psychosis when considering mood disorders with psychotic features or schizoaffective disorder. Review substance and medical causes."
+  },
+  "Bipolar I disorder": {
+    "page": 139,
+    "overview": "Bipolar I disorder is defined by a history of at least one manic episode. Depressive episodes are common.",
+    "criteria": "Mania involves a distinct period of elevated or irritable mood and increased energy or activity, with other marked changes. It generally lasts at least a week, or any duration if hospitalisation is necessary, and causes marked impairment, requires hospitalisation or involves psychosis.",
+    "differentials": "Hypomania is less impairing and has no psychotic features. Look for episodes and a clear change from baseline when separating mania from longstanding ADHD features. Review substance, medication and medical explanations."
+  },
+  "Bipolar II disorder": {
+    "page": 150,
+    "overview": "Bipolar II disorder involves both hypomania and major depression, with no history of mania.",
+    "criteria": "At least one hypomanic episode and one major depressive episode are required. Hypomania lasts at least four consecutive days and brings an observable change in functioning without marked impairment, hospitalisation or psychosis.",
+    "differentials": "Any history of mania shifts consideration toward bipolar I disorder. When someone presents with depression, ask about earlier periods of changed mood and energy to distinguish bipolar II from major depressive disorder."
+  },
+  "Major depressive disorder": {
+    "page": 183,
+    "overview": "A depressive disorder involving a marked change in mood or enjoyment alongside changes in thinking, activity or physical functioning.",
+    "criteria": "A major depressive episode requires at least five symptoms over the same two weeks, including depressed mood or loss of interest or pleasure. Symptoms cause significant distress or impairment. Assess exclusions and any history of mania or hypomania.",
+    "differentials": "Check for past mania or hypomania when considering bipolar disorder. In bereavement, the timing, focus and pattern of symptoms can help distinguish grief from an episode of depression, and both can coexist."
+  },
+  "Social anxiety disorder": {
+    "page": 229,
+    "overview": "Persistent fear of situations where a person may be watched, judged or embarrassed.",
+    "criteria": "Situations involving possible scrutiny reliably trigger fear and are avoided or endured with intense anxiety. The fear is out of proportion to the actual threat in context, typically persists six months or more, and causes significant distress or impairment.",
+    "differentials": "In agoraphobia, the central fear involves difficulty escaping or getting help. With social anxiety, the concern centres on negative evaluation. Panic attacks that occur only when social scrutiny is expected can be part of social anxiety."
+  },
+  "Panic disorder": {
+    "page": 235,
+    "overview": "Repeated unexpected panic attacks followed by lasting concern about them or changes in behaviour to avoid them.",
+    "criteria": "At least one attack is followed by a month or more of concern about more attacks or their consequences, or behaviour changes related to the attacks. Review medical and substance explanations and whether attacks occur only in situations tied to another disorder.",
+    "differentials": "Panic attacks can occur in social anxiety and specific phobias, where they are usually tied to the feared situation. Consider medical or substance-related causes of panic-like symptoms."
+  },
+  "Generalised anxiety disorder": {
+    "page": 250,
+    "overview": "Frequent and hard-to-control worry across several areas of life.",
+    "criteria": "Excessive worry occurs more often than not for at least six months and is difficult to control. It occurs with symptoms such as restlessness, tension or disrupted sleep and causes significant distress or impairment. The number of associated symptoms required differs for children and adults.",
+    "differentials": "The worry in social anxiety centres on judgement by others. OCD involves intrusive obsessions or rituals, which can resemble worry from the outside. Review mood, medical and substance explanations."
+  },
+  "Obsessive-compulsive disorder (OCD)": {
+    "page": 265,
+    "overview": "Intrusive thoughts, images or urges, repetitive actions or mental rituals, or a combination of these.",
+    "criteria": "Obsessions, compulsions or both take up substantial time or cause significant distress or impairment. A person may perform a ritual to reduce discomfort, prevent a feared outcome or follow a rigid rule.",
+    "differentials": "Generalised anxiety tends to involve worries about everyday events. In body dysmorphic disorder, the preoccupation centres on perceived flaws in appearance. Repetitive actions can also occur with tics, where the experience and purpose of the movement may differ."
+  },
+  "Post-traumatic stress disorder (PTSD)": {
+    "page": 301,
+    "overview": "A lasting pattern of difficulties after exposure to a qualifying traumatic event.",
+    "criteria": "For people older than six, the pattern includes intrusive symptoms, avoidance, changes in mood or thinking, and changes in alertness or reactivity. It lasts more than a month and causes significant distress or impairment. Younger children have separate criteria.",
+    "differentials": "Acute stress disorder covers an earlier window after trauma. Adjustment disorder can follow a wider range of stressors and may be considered when the specific PTSD pattern is absent."
+  },
+  "Prolonged grief disorder": {
+    "page": 322,
+    "overview": "Persistent and impairing grief centred on the death of someone close.",
+    "criteria": "The death occurred at least 12 months earlier in adults or six months earlier in children and adolescents. Persistent yearning or preoccupation occurs with other grief symptoms and significant distress or impairment, beyond cultural and contextual expectations.",
+    "differentials": "Consider the person’s cultural context and the impact on daily life when distinguishing this from expected grief. Depression often involves a wider loss of interest. PTSD may centre more on threat and the traumatic event, and these conditions can coexist."
+  },
+  "Borderline personality disorder": {
+    "page": 752,
+    "overview": "A longstanding pattern involving instability in relationships, self-image and emotions, alongside prominent impulsivity.",
+    "criteria": "The pattern is evident by early adulthood across different settings. The manual requires at least five features from a broader set, which can include intense efforts to avoid abandonment, unstable relationships and strong shifts in emotion.",
+    "differentials": "Check whether the pattern persists across time and settings, including outside distinct mood episodes, when considering bipolar disorders. Traits can overlap with other personality disorders and with features associated with trauma."
+  },
+  "Anorexia nervosa": {
+    "page": 381,
+    "overview": "An eating disorder involving restricted intake, significantly low weight and persistent difficulties around weight or shape.",
+    "criteria": "Restriction leads to significantly low body weight in context. There is intense fear of weight gain or persistent behaviour that interferes with gaining weight, together with disturbances in how weight or shape is experienced, evaluated or recognised.",
+    "differentials": "Restriction in ARFID is not driven by concerns about weight or shape. Consider medical causes of low weight and review how any bingeing or purging relates to the period of low weight."
+  },
+  "Insomnia disorder": {
+    "page": 409,
+    "overview": "Ongoing difficulty falling asleep, staying asleep or returning to sleep after waking early.",
+    "criteria": "Sleep difficulty occurs despite adequate opportunity for sleep, usually at least three nights per week for three months or more, with significant distress or daytime impairment.",
+    "differentials": "Distinguish insufficient opportunity to sleep, difficulty sleeping at the required clock times and sleep disruption due to another sleep disorder, such as a breathing-related condition."
+  }
+}

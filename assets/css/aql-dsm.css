@@ -1,26 +1,106 @@
-.prose.dsm-page { max-width: 58rem; }
-.dsm { margin-block: 2rem 4rem; }
+.prose.dsm-page { max-width: 78rem; }
+.dsm { margin-block: 1.65rem 4rem; }
 .dsm [hidden] { display: none !important; }
-.dsm-network { --wire: color-mix(in srgb, var(--accent) 40%, var(--rule)); }
-.dsm-choose { display: grid; gap: .4rem; margin-block: 1.45rem; color: var(--muted); font-size: .9rem; }
-.dsm-choose select { width: 100%; max-width: 38rem; min-height: 44px; padding: .55rem .75rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--background); color: var(--text); font: inherit; }
-.dsm-graph { --stem: 1.35rem; margin-block: 1.6rem; }
-.dsm-hub { width: fit-content; max-width: 100%; margin: 0 auto; padding: .8rem 1.25rem; border: 1px solid var(--wire); border-radius: .65rem; text-align: center; background: var(--background); }
-.dsm-hub span { color: var(--accent); font-size: .78rem; }
-.dsm-hub h3 { margin: .25rem 0 0; font-size: clamp(1.05rem, 2.5vw, 1.45rem); line-height: 1.3; }
-.dsm-branches { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; padding-top: calc(2 * var(--stem)); }
-.dsm-branches::before, .dsm-branches::after, .dsm-branches button::before { content: ''; position: absolute; pointer-events: none; }
-.dsm-branches::before { inset: 0 auto auto 50%; height: var(--stem); border-left: 1px solid var(--wire); }
-.dsm-branches::after { top: var(--stem); left: 12.5%; right: 12.5%; border-top: 1px solid var(--wire); }
-.dsm-branches button { position: relative; min-height: 48px; padding: .4rem .2rem; border: 1px solid var(--wire); border-radius: .4rem; background: var(--background); color: var(--text); font: inherit; font-size: clamp(.75rem, 2vw, .94rem); cursor: pointer; overflow-wrap: anywhere; }
-.dsm-branches button::before { bottom: 100%; left: 50%; height: var(--stem); border-left: 1px solid var(--wire); }
-.dsm-branches button:is(:hover, [aria-pressed="true"]) { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 13px color-mix(in srgb, var(--accent) 20%, transparent); }
-.dsm-branches button[aria-pressed="true"]::before { border-color: var(--accent); }
-.dsm-network :is(button, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.dsm-reading { padding: 1rem clamp(.9rem, 3vw, 1.5rem); border-left: 2px solid var(--accent); background: color-mix(in srgb, var(--background) 96%, var(--accent)); overflow-wrap: anywhere; }
-.dsm-reading h4 { margin: 0 0 .5rem; font-size: 1.12rem; }
-.dsm-source { font-size: .875rem; color: var(--muted); margin-top: .9rem; }
-.dsm-entries { padding-left: 1.2rem; columns: 2 15rem; }
-.dsm-entries li { break-inside: avoid; }
+.dsm-network { --wire: color-mix(in srgb, var(--accent) 37%, transparent); }
+.dsm-toolbar { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .3rem 1rem; margin-block: .8rem; }
+.dsm-trail, .dsm-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; font-size: .84rem; }
+.dsm-trail > * + *::before { content: '›'; display: inline-block; margin-inline-end: .55rem; color: var(--muted); }
+.dsm-trail button, .dsm-pagination button, .dsm-close { color: var(--accent); background: none; border: 0; font: inherit; padding: 0; cursor: pointer; }
+.dsm-trail button { min-height: 32px; }
+.dsm-hint { font-size: .85rem; color: var(--muted); margin: 0 !important; }
+.dsm-stage {
+  height: 455px;
+  isolation: isolate;
+  position: relative;
+  border-block: 1px solid var(--rule);
+  overflow: clip;
+  background: radial-gradient(ellipse at 50% 44%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 68%);
+}
+.dsm-stage.dsm-atlas { height: 600px; }
+.dsm-stage.dsm-wide-branch { height: 530px; }
+.dsm-scene, .dsm-wires, .dsm-nodes { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dsm-wires, .dsm-nodes { pointer-events: none; }
+.dsm-wires path { fill: none; stroke: var(--wire); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.dsm-node {
+  position: absolute;
+  width: min(10.2rem, 19%);
+  transform: translate(-50%, -15px);
+  display: grid;
+  justify-items: center;
+  gap: .28rem;
+  padding: .27rem .12rem .33rem;
+  min-height: 44px;
+  color: var(--text);
+  background: none;
+  border: 0;
+  border-radius: .35rem;
+  text-align: center;
+  font: inherit;
+  pointer-events: auto;
+}
+button.dsm-node { cursor: pointer; }
+.dsm-dot {
+  width: 16px;
+  aspect-ratio: 1;
+  display: block;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 63%, var(--text));
+  box-shadow: 0 0 11px color-mix(in srgb, var(--accent) 56%, transparent);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.dsm-node-label {
+  background: color-mix(in srgb, var(--background) 90%, transparent);
+  border-radius: .2rem;
+  padding: .08em .22em;
+  font-size: .87rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.dsm-entry .dsm-dot { width: 13px; }
+.dsm-note .dsm-dot { background: var(--text); border-color: var(--accent); }
+.dsm-back .dsm-dot { background: var(--background); border-color: var(--accent); }
+.dsm-focus .dsm-dot { background: var(--text); transform: scale(1.7); }
+.dsm-focus .dsm-node-label { font-weight: 700; color: var(--accent); }
+.dsm-node:is(:hover, :focus-visible, [aria-expanded="true"]) .dsm-dot { transform: scale(1.35); box-shadow: 0 0 19px var(--accent); }
+.dsm-focus:is(:hover, :focus-visible) .dsm-dot { transform: scale(1.7); }
+.dsm-network :is(button, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.dsm-bubble {
+  position: absolute;
+  z-index: 2;
+  width: min(390px, calc(100% - 20px));
+  max-height: calc(100% - 16px);
+  overflow: auto;
+  transform: translateX(-50%);
+  background: color-mix(in srgb, var(--background) 95%, var(--accent));
+  border: 1px solid var(--accent);
+  border-radius: .75rem;
+  padding: .9rem 2.35rem 1rem 1.05rem;
+  box-shadow: 0 0 20px color-mix(in srgb, var(--accent) 19%, transparent), 0 8px 26px #0005;
+  animation: dsm-bubble-in 180ms ease-out;
+}
+.dsm-bubble h3 { margin: .2rem 0 .55rem; line-height: 1.2; font-size: 1.08rem; }
+.dsm-bubble-context { color: var(--accent); font-size: .75rem; margin: 0 !important; }
+.dsm-bubble-body { font-size: .9rem; line-height: 1.5; }
+.dsm-bubble-source { display: inline-block; margin-top: .6rem; font-size: .8rem; }
+.dsm-close { position: absolute; right: .2rem; top: .15rem; width: 42px; height: 42px; font-size: 1.35rem; }
+.dsm-pagination { justify-content: space-between; margin-block: .6rem; }
+.dsm-pagination button { min-height: 44px; }
+.dsm-pagination button:disabled { opacity: .45; cursor: default; }
+.dsm-source { font-size: .84rem; color: var(--muted); margin-top: 1rem; }
 .dsm-fallback details { margin-block: .6rem; }
 .dsm-fallback summary { cursor: pointer; }
+@keyframes dsm-bubble-in { from { opacity: 0; translate: 0 5px; } }
+@media (max-width: 740px) {
+  .dsm-node { width: 23%; }
+}
+@media (max-width: 518px) {
+  .dsm-node { width: min(29%, 7.8rem); }
+  .dsm-node-label { font-size: .75rem; }
+  .dsm-stage.dsm-atlas { height: 750px; }
+  .dsm-stage.dsm-wide-branch { height: 575px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dsm-dot { transition: none; }
+  .dsm-bubble { animation: none; }
+}
