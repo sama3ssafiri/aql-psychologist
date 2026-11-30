@@ -23,9 +23,31 @@ permalink: /
 
 <script src="{{ '/assets/js/aql-neuron.js' | relative_url }}" defer></script>
 
+<section class="home-explore" aria-labelledby="explore-title">
+  <h2 id="explore-title" class="section-heading">Explore</h2>
+  <div class="home-explore-links">
+    <a href="{{ '/visuals/' | relative_url }}">
+      <span class="home-explore-label">Visuals</span>
+      <strong>DSM‑5‑TR Explorer <span aria-hidden="true">→</span></strong>
+      <span>Browse diagnostic chapters with an interactive wheel.</span>
+    </a>
+    <a href="{{ '/resources/' | relative_url }}">
+      <span class="home-explore-label">Resources</span>
+      <strong>Games and activities <span aria-hidden="true">→</span></strong>
+      <span>Try a short activity on patience or changing perspective.</span>
+    </a>
+  </div>
+</section>
+
 <section class="home-posts" aria-labelledby="posts-title">
-  <h2 id="posts-title" class="section-heading">{{ site.data.aql_home.posts_heading | escape }}</h2>
+  <div class="home-posts-heading">
+    <h2 id="posts-title" class="section-heading">{{ site.data.aql_home.posts_heading | escape }}</h2>
+    <a class="home-posts-link" href="{{ '/posts/' | relative_url }}">All Posts <span aria-hidden="true">→</span></a>
+  </div>
   {% include aql-post-list.html %}
+  <div class="home-posts-footer">
+    <a class="home-posts-link" href="{{ '/posts/' | relative_url }}">All Posts <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 
 <dialog id="signal-contact" aria-labelledby="signal-title">
