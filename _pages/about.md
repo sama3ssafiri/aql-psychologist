@@ -29,12 +29,7 @@ permalink: /
     <a href="{{ '/visuals/' | relative_url }}">
       <span class="home-explore-label">Visuals</span>
       <strong>DSM‑5‑TR Explorer <span aria-hidden="true">→</span></strong>
-      <span>Browse diagnostic chapters with an interactive wheel.</span>
-    </a>
-    <a href="{{ '/resources/' | relative_url }}">
-      <span class="home-explore-label">Resources</span>
-      <strong>Games and activities <span aria-hidden="true">→</span></strong>
-      <span>Try a short activity on patience or changing perspective.</span>
+      <span>Explore diagnostic chapters and their key distinctions.</span>
     </a>
   </div>
 </section>

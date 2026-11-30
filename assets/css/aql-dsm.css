@@ -1,41 +1,26 @@
-.prose.dsm-page { max-width: 64rem; }
+.prose.dsm-page { max-width: 58rem; }
 .dsm { margin-block: 2rem 4rem; }
 .dsm [hidden] { display: none !important; }
-.dsm-app { --edge: color-mix(in srgb, var(--accent) 26%, var(--rule)); }
-.dsm-toolbar { display: flex; justify-content: space-between; gap: .7rem 1.2rem; flex-wrap: wrap; align-items: end; border-bottom: 1px solid var(--edge); padding: .75rem 0; margin-bottom: 1.5rem; }
-.dsm-trail { display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; font-size: .85rem; color: var(--muted); }
-.dsm-trail button + *::before { content: '/'; color: var(--muted); margin-right: .45rem; }
-.dsm-search-label { display: grid; gap: .25rem; font-size: .85rem; color: var(--muted); }
-.dsm-search-label input { width: min(100%, 17rem); padding: .45rem .7rem; border: 1px solid var(--edge); border-radius: .35rem; font: inherit; color: var(--text); background: var(--background); }
-.dsm-workspace { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(1.2rem, 4vw, 3rem); align-items: start; }
-.dsm-dial-space { text-align: center; }
-.dsm-dial { width: min(100%, 29rem); display: block; margin: auto; overflow: visible; }
-.dsm-wheel-guide { fill: none; stroke: var(--edge); stroke-dasharray: 1 5; }
-.dsm-wheel-core { fill: var(--background); stroke: var(--edge); }
-.dsm-wheel-title, .dsm-wheel-sub, .dsm-wedge text { fill: var(--text); font-size: 13px; pointer-events: none; }
-.dsm-wheel-title { fill: var(--accent); font-size: 24px; font-weight: 650; }
-.dsm-wheel-sub { fill: var(--muted); font-size: 11px; }
-.dsm-wedge { cursor: pointer; outline: none; }
-.dsm-wedge path { fill: color-mix(in srgb, var(--accent) 9%, var(--background)); stroke: var(--edge); stroke-width: 1; }
-.dsm-wedge:nth-of-type(even) path { fill: color-mix(in srgb, var(--accent) 14%, var(--background)); }
-.dsm-wedge:is(:hover, :focus-visible, [aria-pressed=true]) path { fill: color-mix(in srgb, var(--accent) 27%, var(--background)); stroke: var(--accent); stroke-width: 2; }
-.dsm-wedge:is(:hover, :focus-visible, [aria-pressed=true]) text { font-weight: 650; }
-.dsm-pager { display: flex; justify-content: center; align-items: center; gap: .9rem; margin-top: .7rem; font-size: .85rem; }
-.dsm-app button { cursor: pointer; min-height: 40px; padding: .4rem .65rem; font: inherit; color: var(--text); background: var(--background); border: 1px solid var(--edge); border-radius: .35rem; }
-.dsm-app button:hover { color: var(--accent); border-color: var(--accent); }
-.dsm-app button:disabled { opacity: .4; cursor: default; }
-.dsm-app button:focus-visible, .dsm-app input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.dsm-inspector { padding: 1.05rem 1.2rem; background: color-mix(in srgb, var(--background) 96%, var(--accent)); border: 1px solid var(--edge); border-radius: .75rem; min-width: 0; }
-.dsm-inspector h3 { margin: .35rem 0 .9rem; font-size: clamp(1.25rem, 3vw, 1.85rem); line-height: 1.2; overflow-wrap: anywhere; }
-.dsm-level { margin: 0; font-size: .8rem; color: var(--accent); }
-.dsm .dsm-picker { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
-.dsm-picker button { width: 100%; text-align: left; font-size: .9rem; overflow-wrap: anywhere; }
-.dsm-entry-content details { border-top: 1px solid var(--edge, var(--rule)); padding-block: .45rem; }
-.dsm summary { cursor: pointer; padding: .4rem 0; }
-.dsm-selection > button { margin-top: .7rem; }
-.dsm-sources, .dsm-chapter, .dsm-group-note { color: var(--muted); font-size: .875rem; }
-.dsm-group-note { margin-top: 1.25rem; }
-@media (max-width: 759px) {
-  .dsm-workspace { grid-template-columns: 1fr; }
-  .dsm-dial { width: min(100%, 24rem); }
-}
+.dsm-network { --wire: color-mix(in srgb, var(--accent) 40%, var(--rule)); }
+.dsm-choose { display: grid; gap: .4rem; margin-block: 1.45rem; color: var(--muted); font-size: .9rem; }
+.dsm-choose select { width: 100%; max-width: 38rem; min-height: 44px; padding: .55rem .75rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--background); color: var(--text); font: inherit; }
+.dsm-graph { --stem: 1.35rem; margin-block: 1.6rem; }
+.dsm-hub { width: fit-content; max-width: 100%; margin: 0 auto; padding: .8rem 1.25rem; border: 1px solid var(--wire); border-radius: .65rem; text-align: center; background: var(--background); }
+.dsm-hub span { color: var(--accent); font-size: .78rem; }
+.dsm-hub h3 { margin: .25rem 0 0; font-size: clamp(1.05rem, 2.5vw, 1.45rem); line-height: 1.3; }
+.dsm-branches { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; padding-top: calc(2 * var(--stem)); }
+.dsm-branches::before, .dsm-branches::after, .dsm-branches button::before { content: ''; position: absolute; pointer-events: none; }
+.dsm-branches::before { inset: 0 auto auto 50%; height: var(--stem); border-left: 1px solid var(--wire); }
+.dsm-branches::after { top: var(--stem); left: 12.5%; right: 12.5%; border-top: 1px solid var(--wire); }
+.dsm-branches button { position: relative; min-height: 48px; padding: .4rem .2rem; border: 1px solid var(--wire); border-radius: .4rem; background: var(--background); color: var(--text); font: inherit; font-size: clamp(.75rem, 2vw, .94rem); cursor: pointer; overflow-wrap: anywhere; }
+.dsm-branches button::before { bottom: 100%; left: 50%; height: var(--stem); border-left: 1px solid var(--wire); }
+.dsm-branches button:is(:hover, [aria-pressed="true"]) { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 13px color-mix(in srgb, var(--accent) 20%, transparent); }
+.dsm-branches button[aria-pressed="true"]::before { border-color: var(--accent); }
+.dsm-network :is(button, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.dsm-reading { padding: 1rem clamp(.9rem, 3vw, 1.5rem); border-left: 2px solid var(--accent); background: color-mix(in srgb, var(--background) 96%, var(--accent)); overflow-wrap: anywhere; }
+.dsm-reading h4 { margin: 0 0 .5rem; font-size: 1.12rem; }
+.dsm-source { font-size: .875rem; color: var(--muted); margin-top: .9rem; }
+.dsm-entries { padding-left: 1.2rem; columns: 2 15rem; }
+.dsm-entries li { break-inside: avoid; }
+.dsm-fallback details { margin-block: .6rem; }
+.dsm-fallback summary { cursor: pointer; }

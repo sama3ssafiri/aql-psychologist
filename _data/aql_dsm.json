@@ -24,7 +24,11 @@
       "Unspecified tic disorder",
       "Other specified neurodevelopmental disorder",
       "Unspecified neurodevelopmental disorder"
-    ]
+    ],
+    "page": 35,
+    "summary": "Developmental differences in cognition, communication, attention, learning or movement.",
+    "criteria": "Consider early development, persistence and effects on daily life. Requirements vary by domain.",
+    "differentials": "Compare overlapping language, autism and intellectual developmental profiles using developmental history."
   },
   {
     "title": "Schizophrenia spectrum and other psychotic disorders",
@@ -42,7 +46,11 @@
       "Unspecified catatonia",
       "Other specified schizophrenia spectrum and other psychotic disorder",
       "Unspecified schizophrenia spectrum and other psychotic disorder"
-    ]
+    ],
+    "page": 101,
+    "summary": "Conditions involving psychosis or catatonia.",
+    "criteria": "Identify the features, their duration and their relationship to mood episodes.",
+    "differentials": "Consider mood disorders with psychotic features, substance effects and medical causes."
   },
   {
     "title": "Bipolar and related disorders",
@@ -55,7 +63,11 @@
       "Other specified bipolar and related disorder",
       "Unspecified bipolar and related disorder",
       "Unspecified mood disorder"
-    ]
+    ],
+    "page": 139,
+    "summary": "Conditions involving episodes or patterns of changes in mood, energy and activity.",
+    "criteria": "Bipolar I requires mania. Bipolar II involves hypomania and major depression, with no history of mania.",
+    "differentials": "Compare episodic changes with enduring traits. Consider substances, medication and medical causes."
   },
   {
     "title": "Depressive disorders",
@@ -69,7 +81,11 @@
       "Other specified depressive disorder",
       "Unspecified depressive disorder",
       "Unspecified mood disorder"
-    ]
+    ],
+    "page": 177,
+    "summary": "Conditions involving depressive mood patterns and changes in energy, motivation or thinking.",
+    "criteria": "Major depression is assessed as an episode. Persistent depressive disorder uses a longer course.",
+    "differentials": "Check for past mania or hypomania. Consider grief, medical illness and substance effects."
   },
   {
     "title": "Anxiety disorders",
@@ -85,7 +101,11 @@
       "Anxiety disorder due to another medical condition",
       "Other specified anxiety disorder",
       "Unspecified anxiety disorder"
-    ]
+    ],
+    "page": 215,
+    "summary": "Conditions involving fear, anxiety and related avoidance.",
+    "criteria": "The focus of fear, duration and impact help distinguish diagnoses.",
+    "differentials": "Consider whether fear centres on panic, scrutiny, separation or several areas of life. Review trauma and OCD explanations."
   },
   {
     "title": "Obsessive-compulsive and related disorders",
@@ -99,7 +119,11 @@
       "Obsessive-compulsive and related disorder due to another medical condition",
       "Other specified obsessive-compulsive and related disorder",
       "Unspecified obsessive-compulsive and related disorder"
-    ]
+    ],
+    "page": 263,
+    "summary": "Conditions involving intrusive experiences, repetitive behaviour or recurring preoccupations.",
+    "criteria": "Examine what drives the behaviour, how persistent it is and how much distress, time or interference it produces.",
+    "differentials": "Compare the function of rituals with tics, autistic routines, appearance-related behaviour and generalised worry."
   },
   {
     "title": "Trauma- and stressor-related disorders",
@@ -112,7 +136,11 @@
       "Prolonged grief disorder",
       "Other specified trauma- and stressor-related disorder",
       "Unspecified trauma- and stressor-related disorder"
-    ]
+    ],
+    "page": 295,
+    "summary": "Conditions related to trauma, stress, severe early neglect or bereavement.",
+    "criteria": "The stressor, symptom pattern, timing and developmental context vary by diagnosis.",
+    "differentials": "Compare acute stress disorder, PTSD and adjustment disorder. Consider cultural context when evaluating grief."
   },
   {
     "title": "Dissociative disorders",
@@ -122,7 +150,11 @@
       "Depersonalisation/derealisation disorder",
       "Other specified dissociative disorder",
       "Unspecified dissociative disorder"
-    ]
+    ],
+    "page": 329,
+    "summary": "Conditions involving disruption of memory, identity or the experience of self or surroundings.",
+    "criteria": "The form of the disruption and its effects help distinguish diagnoses.",
+    "differentials": "Consider seizure disorders, substances, trauma-related presentations and culturally accepted experiences."
   },
   {
     "title": "Somatic symptom and related disorders",
@@ -134,7 +166,11 @@
       "Factitious disorder",
       "Other specified somatic symptom and related disorder",
       "Unspecified somatic symptom and related disorder"
-    ]
+    ],
+    "page": 349,
+    "summary": "Conditions concerning physical symptoms, illness worries, functional neurological symptoms or psychological factors in medical care.",
+    "criteria": "Requirements differ. Somatic symptom disorder considers excessive concern, feelings or behaviour around symptoms.",
+    "differentials": "Compare illness anxiety, functional neurological symptoms and intentional falsification. Physical illness can coexist."
   },
   {
     "title": "Feeding and eating disorders",
@@ -147,7 +183,11 @@
       "Binge-eating disorder",
       "Other specified feeding or eating disorder",
       "Unspecified feeding or eating disorder"
-    ]
+    ],
+    "page": 371,
+    "summary": "Conditions affecting eating, feeding or intake.",
+    "criteria": "Assess the pattern, persistence and nutritional or functional effects. The role of weight and shape concerns varies.",
+    "differentials": "Compare ARFID with anorexia by exploring the reasons for restriction. Compensatory behaviours help distinguish bulimia from binge-eating disorder."
   },
   {
     "title": "Elimination disorders",
@@ -156,7 +196,11 @@
       "Encopresis",
       "Other specified elimination disorder",
       "Unspecified elimination disorder"
-    ]
+    ],
+    "page": 399,
+    "summary": "Conditions involving repeated urination or bowel movements in inappropriate places.",
+    "criteria": "Assess developmental age and the pattern and frequency of events.",
+    "differentials": "Check medical and substance explanations and consider constipation when assessing encopresis."
   },
   {
     "title": "Sleep-wake disorders",
@@ -179,7 +223,11 @@
       "Unspecified hypersomnolence disorder",
       "Other specified sleep-wake disorder",
       "Unspecified sleep-wake disorder"
-    ]
+    ],
+    "page": 407,
+    "summary": "Conditions affecting sleep timing, quality, alertness or breathing, or involving unusual events during sleep.",
+    "criteria": "Assess duration, sleep opportunity and daytime impact. Some entries require objective findings.",
+    "differentials": "Compare insufficient sleep, circadian timing, breathing problems and medication effects."
   },
   {
     "title": "Sexual dysfunctions",
@@ -194,7 +242,11 @@
       "Substance/medication-induced sexual dysfunction",
       "Other specified sexual dysfunction",
       "Unspecified sexual dysfunction"
-    ]
+    ],
+    "page": 477,
+    "summary": "Conditions involving difficulties with sexual desire, arousal, orgasm or pain.",
+    "criteria": "Assess the nature, persistence, context and distress associated with the difficulty.",
+    "differentials": "Consider relationship context, medical causes and medication effects."
   },
   {
     "title": "Gender dysphoria",
@@ -203,7 +255,11 @@
       "Gender dysphoria in adolescents and adults",
       "Other specified gender dysphoria",
       "Unspecified gender dysphoria"
-    ]
+    ],
+    "page": 511,
+    "summary": "Entries concerning distress or impairment associated with gender incongruence.",
+    "criteria": "The manual provides separate requirements for children and for adolescents and adults.",
+    "differentials": "Consider other sources of distress and possible co-occurrence. Gender expression alone does not establish the diagnosis."
   },
   {
     "title": "Disruptive, impulse-control, and conduct disorders",
@@ -216,7 +272,11 @@
       "Kleptomania",
       "Other specified disruptive, impulse-control, and conduct disorder",
       "Unspecified disruptive, impulse-control, and conduct disorder"
-    ]
+    ],
+    "page": 521,
+    "summary": "Conditions involving difficulties in behavioural or emotional control.",
+    "criteria": "Assess the type, frequency, context and motivation of the behaviour using the individual entry.",
+    "differentials": "Compare enduring patterns with episodes associated with mood, substances or developmental conditions."
   },
   {
     "title": "Substance-related and addictive disorders",
@@ -261,7 +321,11 @@
       "Other (or unknown) substance intoxication",
       "Other (or unknown) substance withdrawal",
       "Hallucinogen persisting perception disorder"
-    ]
+    ],
+    "page": 543,
+    "summary": "Conditions associated with substance use, intoxication, withdrawal or induced symptoms, plus gambling disorder.",
+    "criteria": "Identify the behaviour or substance and the timing, pattern and consequences.",
+    "differentials": "Distinguish substance effects and withdrawal from independent symptoms or medical causes."
   },
   {
     "title": "Neurocognitive disorders",
@@ -284,7 +348,11 @@
       "Neurocognitive disorder due to another medical condition",
       "Neurocognitive disorder due to multiple aetiologies",
       "Unspecified neurocognitive disorder"
-    ]
+    ],
+    "page": 667,
+    "summary": "Conditions involving acquired changes in cognition, including delirium.",
+    "criteria": "Assess change from baseline, course and effects on independence. Delirium has a distinct pattern of attention and awareness changes.",
+    "differentials": "Compare acute fluctuating changes with sustained decline. Consider depression, medications and medical causes."
   },
   {
     "title": "Personality disorders",
@@ -302,7 +370,11 @@
       "Personality change due to another medical condition",
       "Other specified personality disorder",
       "Unspecified personality disorder"
-    ]
+    ],
+    "page": 733,
+    "summary": "Enduring patterns of experience and behaviour that affect functioning across contexts.",
+    "criteria": "Assess persistence, pervasiveness and impact using the individual disorder criteria.",
+    "differentials": "Distinguish enduring patterns from temporary episodes, substance effects and culturally expected behaviour."
   },
   {
     "title": "Paraphilic disorders",
@@ -317,7 +389,11 @@
       "Transvestic disorder",
       "Other specified paraphilic disorder",
       "Unspecified paraphilic disorder"
-    ]
+    ],
+    "page": 779,
+    "summary": "Conditions involving particular sexual arousal patterns that meet disorder-specific requirements.",
+    "criteria": "Use the relevant duration and distress, impairment or behavioural requirements for the individual diagnosis.",
+    "differentials": "Distinguish the interest itself from the additional requirements for a disorder."
   },
   {
     "title": "Other mental disorders and additional codes",
@@ -326,7 +402,11 @@
       "Unspecified mental disorder due to another medical condition",
       "Other specified mental disorder",
       "Unspecified mental disorder"
-    ]
+    ],
+    "page": 803,
+    "summary": "Residual mental disorder categories and additional coding entries.",
+    "criteria": "Use the individual entry and available clinical information to determine whether a reason is specified.",
+    "differentials": "Consider more specific diagnoses and medical explanations where supported by the history."
   },
   {
     "title": "Medication-induced movement disorders and other adverse effects of medication",
@@ -342,7 +422,11 @@
       "Other medication-induced movement disorder",
       "Antidepressant discontinuation syndrome",
       "Other adverse effect of medication"
-    ]
+    ],
+    "page": 807,
+    "summary": "Medication-related movement syndromes and adverse effects.",
+    "criteria": "Assess the type of reaction and its timing relative to medication exposure.",
+    "differentials": "Consider primary neurological disorders and features of the underlying presentation."
   },
   {
     "title": "Other conditions that may be a focus of clinical attention",
@@ -355,6 +439,10 @@
       "Legal and psychosocial circumstances",
       "Personal history and other health-related circumstances",
       "Suicidal behaviour and nonsuicidal self-injury"
-    ]
+    ],
+    "page": 821,
+    "summary": "Psychosocial circumstances and other concerns that can be recorded as a focus of care.",
+    "criteria": "Use the applicable recording guidance. This chapter has no shared mental-disorder criteria.",
+    "differentials": "Distinguish circumstances to document from any co-occurring mental disorder that independently meets diagnostic requirements."
   }
 ]

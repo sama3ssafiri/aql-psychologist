@@ -293,25 +293,8 @@ body:has(.neuron-wash) { isolation: isolate; }
 .signal-submit:disabled { opacity: .65; cursor: wait; }
 .signal-status:not(:empty) { margin-top: .75rem; }
 
-/* Fine dot paper behind the page and the home signal. */
-html {
-  --backdrop-dot-spacing: 1.75rem;
-  --backdrop-dot: rgb(255 255 255 / 17%);
-  background-color: var(--background);
-  background-image: radial-gradient(circle, var(--backdrop-dot) .75px, transparent 1px);
-  background-size: var(--backdrop-dot-spacing) var(--backdrop-dot-spacing);
-  background-position: center top;
-}
-html[data-theme="light"] { --backdrop-dot: rgb(40 24 65 / 16%); }
-html:has(.homepage) { background-image: none; }
+html { background-color: var(--background); }
 body { background: transparent; }
-@media (max-width: 640px) {
-  html { --backdrop-dot-spacing: 1.4rem; }
-}
-@media print {
-  html { background-image: none; }
-  body { background: var(--background); }
-}
 
 /* A quiet responsive star field lives underneath page content and the home signal. */
 body { isolation: isolate; }

@@ -1,74 +1,47 @@
-{% assign dsm_manual = 'https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890425787' %}
-{% assign ocd_chapter = 'https://psychiatryonline.org/doi/10.1176/appi.books.9780890425787.x06_Obsessive_Compulsive_and_Related_Disorders' %}
+{% assign manual = 'https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890425787' %}
 <section class="dsm" aria-labelledby="dsm-title">
   <h2 id="dsm-title">DSM‑5‑TR Explorer</h2>
-  <p>Browse by chapter or search for a diagnosis.</p>
-  <div class="dsm-app" hidden>
-    <div class="dsm-toolbar">
-      <nav class="dsm-trail" aria-label="Explorer path"></nav>
-      <label class="dsm-search-label">Search
-        <input id="dsm-search" type="search" placeholder="Try OCD or anxiety" autocomplete="off">
-      </label>
-    </div>
-    <div class="dsm-workspace">
-      <div class="dsm-dial-space">
-        <svg class="dsm-dial" viewBox="0 0 420 420" aria-label="DSM browsing wheel"></svg>
-        <div class="dsm-pager" hidden>
-          <button class="dsm-prev" type="button" aria-label="Previous wheel page">←</button>
-          <span class="dsm-page-count" aria-live="polite"></span>
-          <button class="dsm-next" type="button" aria-label="Next wheel page">→</button>
-        </div>
-      </div>
-      <section class="dsm-inspector" aria-labelledby="dsm-entry-title">
-        <p class="dsm-level"></p>
-        <h3 id="dsm-entry-title" tabindex="-1"></h3>
-        <div class="dsm-selection"></div>
-      </section>
-    </div>
-    <p class="dsm-group-note">The browsing groups organise the wheel. The chapters within them follow the DSM‑5‑TR.</p>
-  </div>
-  <div class="dsm-tree">
-    {% for chapter in site.data.aql_dsm %}
-    <details class="dsm-branch">
-      <summary>{{ chapter.title | escape }}</summary>
-      <ul>
-        {% for entry in chapter.entries %}
-        <li>
-          <details class="dsm-entry">
-            <summary>{{ entry | escape }}</summary>
-            <div class="dsm-entry-content">
-              <p class="dsm-chapter">{{ chapter.title | escape }}</p>
-              {% unless chapter.title == 'Other conditions that may be a focus of clinical attention' or chapter.title == 'Medication-induced movement disorders and other adverse effects of medication' or chapter.title == 'Other mental disorders and additional codes' %}
-              <details>
-                <summary>Diagnostic criteria</summary>
-                {% if entry == 'Obsessive-compulsive disorder (OCD)' %}
-                <p>Study note. OCD can involve unwanted recurring thoughts or repeated behaviours and mental rituals, or both. Assessment considers the time involved, distress and interference with daily life.</p>
-                <p><a href="{{ ocd_chapter }}">Read the full OCD criteria in DSM‑5‑TR</a></p>
-                {% else %}
-                <p><a href="{{ dsm_manual }}">Look up the criteria in the DSM‑5‑TR</a></p>
-                {% endif %}
-              </details>
-              <details>
-                <summary>Differential diagnosis</summary>
-                {% if entry == 'Obsessive-compulsive disorder (OCD)' %}
-                <p>Study note. Consider whether another condition better explains the pattern. For example, ask what drives repetitive behaviour: a feared outcome, a concern about appearance, or another reason. Consider medication, substance and medical explanations as well.</p>
-                <p><a href="{{ ocd_chapter }}">Read the OCD differential diagnosis in DSM‑5‑TR</a></p>
-                {% else %}
-                <p><a href="{{ dsm_manual }}">Look up differential diagnosis in the DSM‑5‑TR</a></p>
-                {% endif %}
-              </details>
-              {% endunless %}
-              <details>
-                <summary>Full entry and coding notes</summary>
-                <p><a href="{{ dsm_manual }}">Open the DSM‑5‑TR</a> and look for this entry in {{ chapter.title | escape }}.</p>
-              </details>
-            </div>
-          </details>
-        </li>
+  <p>Choose a chapter and follow a branch into its study notes.</p>
+  <div class="dsm-network" hidden>
+    <label class="dsm-choose" for="dsm-chapter">Chapter
+      <select id="dsm-chapter">
+        {% for chapter in site.data.aql_dsm %}
+        <option value="{{ forloop.index0 }}">{{ chapter.title | escape }}</option>
         {% endfor %}
-      </ul>
+      </select>
+    </label>
+    <div class="dsm-graph">
+      <div class="dsm-hub">
+        <span>DSM‑5‑TR · Section II</span>
+        <h3 id="dsm-current"></h3>
+      </div>
+      <div class="dsm-branches" aria-label="Chapter branches">
+        <button type="button" data-branch="overview" aria-controls="dsm-reading">Overview</button>
+        <button type="button" data-branch="criteria" aria-controls="dsm-reading">Criteria</button>
+        <button type="button" data-branch="differentials" aria-controls="dsm-reading">Differentials</button>
+        <button type="button" data-branch="entries" aria-controls="dsm-reading">Entries</button>
+      </div>
+    </div>
+    <section class="dsm-reading" id="dsm-reading" aria-live="polite" aria-atomic="true"></section>
+  </div>
+  <div class="dsm-fallback">
+    {% for chapter in site.data.aql_dsm %}
+    <details class="dsm-chapter">
+      <summary>{{ chapter.title | escape }}</summary>
+      <div data-note="overview"><h4>Overview</h4><p>{{ chapter.summary | escape }}</p></div>
+      <div data-note="criteria"><h4>Criteria in this chapter</h4><p>{{ chapter.criteria | escape }}</p></div>
+      <div data-note="differentials"><h4>Differential diagnosis</h4><p>{{ chapter.differentials | escape }}</p></div>
+      <div data-note="entries">
+        <h4>Index entries</h4>
+        <ul class="dsm-entries">
+          {% for entry in chapter.entries %}
+          <li>{{ entry | escape }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <p class="dsm-source">Chapter starts on p. {{ chapter.page }} in the <a href="{{ manual }}">DSM‑5‑TR (2022)</a>.</p>
     </details>
     {% endfor %}
   </div>
-  <p class="dsm-sources">Educational index with selected study summaries. See the <a href="{{ dsm_manual }}">DSM‑5‑TR</a> and <a href="https://www.psychiatry.org/psychiatrists/practice/dsm/updates-to-dsm/updates-to-dsm-5-tr-criteria-text/">APA updates</a> for the full entries and coding guidance.</p>
+  <p class="dsm-source">Chapter-level study summaries based on the <a href="{{ manual }}">DSM‑5‑TR (2022), Section II</a>. Consult the manual and <a href="https://www.psychiatry.org/psychiatrists/practice/dsm/updates-to-dsm/updates-to-dsm-5-tr-criteria-text/">APA updates</a> for complete criteria, exclusions and codes.</p>
 </section>
